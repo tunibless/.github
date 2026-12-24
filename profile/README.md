@@ -27,6 +27,8 @@ This organization hosts the open-source and internal software of TuniBless:
 |---|---|---|
 | **TuniBless Platform** | Member space & digital identity: profile, portfolio, document vault, guidance follow-up | 🚧 In development |
 
+Full app catalog & roadmap: [22 planned apps and their use cases](https://github.com/tunibless/.github/blob/main/APPS.md)
+
 ```yaml
 platform:
   languages: [Français, English, العربية (RTL), Deutsch]
